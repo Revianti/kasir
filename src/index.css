@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@media print {
+  /* ukuran kertas struk 58mm */
+  @page {
+    size: 58mm auto;
+    margin: 0;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    width: 58mm;
+    font-family: monospace;
+    font-size: 11px;
+    color: #000;
+  }
+
+  /* sembunyikan UI web */
+  .print\\:hidden {
+    display: none !important;
+  }
+
+  /* tampilkan struk */
+  .print\\:block {
+    display: block !important;
+  }
+
+  /* container struk */
+  .struk {
+    width: 58mm;
+    padding: 6px;
+  }
+
+  .struk h1 {
+    font-size: 14px;
+    text-align: center;
+    margin: 4px 0;
+  }
+
+  .struk p {
+    margin: 2px 0;
+  }
+
+  .struk hr {
+    border: none;
+    border-top: 1px dashed #000;
+    margin: 6px 0;
+  }
+
+  .struk-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2px;
+  }
+
+  .struk-total {
+    font-weight: bold;
+  }
+}
